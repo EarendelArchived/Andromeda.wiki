@@ -16,7 +16,7 @@ Welcome to the Andromeda wiki!
   * Fully supported in Andromeda
 * [Purpur](https://github.com/PurpurMC/Purpur)
   * Licensed under [MIT License](https://github.com/PurpurMC/Purpur/blob/ver/1.19.3/LICENSE)
-  * Currently maintained by [PurpurMC](https://github.com/PurpurMC
+  * Currently maintained by [PurpurMC](https://github.com/PurpurMC)
   * Fully supported in Andromeda
 * [Petal](https://github.com/Bloom-host/Petal)
   * Licensed under [GNU General Public License v3.0](https://github.com/Bloom-host/Petal/blob/ver/1.19.2/LICENSE)
