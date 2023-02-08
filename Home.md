@@ -144,3 +144,61 @@ Welcome to the Andromeda wiki!
   * Licensed under GNU Lesser General Public License v3.0
   * Currently maintained by [SmushyTaco](https://modrinth.com/user/SmushyTaco)
   * Fully supported in Andromeda
+
+### Todo
+* [Lithium](https://modrinth.com/mod/lithium)
+  * Licensed under [GNU Lesser General Public License v3.0](https://github.com/CaffeineMC/lithium-fabric/blob/1.19.x/dev/LICENSE.txt)
+  * Currently maintained by [CaffeineMC](https://github.com/CaffeineMC)
+  * 0% Complete.
+* [Memory Leak Fix](https://modrinth.com/mod/memoryleakfix)
+  * Licensed under [GNU Lesser General Public License v2.1](https://github.com/fxmorin/MemoryLeakFix/blob/dev/LICENSE)
+  * Currently maintained by [fxmorin](https://modrinth.com/user/fxmorin)
+  * 0% Complete.
+* [No Unused Chunks](https://modrinth.com/mod/no-unused-chunks)
+  * Licensed under [GNU Lesser General Public License v3.0](https://github.com/TheCSMods/mc-no-unused-chunks/blob/main/LICENSE)
+  * Currently maintained by [The CS Mods](https://modrinth.com/user/TheCSDev)
+  * 0% Complete.
+* [Let Me Despawn](https://modrinth.com/plugin/lmd)
+  * Licensed under [GNU Lesser General Public License v3.0](https://github.com/frikinjay/let-me-despawn/blob/main/LICENSE)
+  * Currently maintained by [frikinjay](https://modrinth.com/user/frikinjay)
+  * 0% Complete.
+* [FX's Rail Optimization](https://modrinth.com/mod/rail-optimization)
+  * Licensed under GNU Lesser General Public License v3.0
+  * Currently maintained by [fxmorin](https://modrinth.com/user/fxmorin)
+  * 0% Complete.
+* [Recipe Cache](https://www.curseforge.com/minecraft/mc-mods/recipe-cache)
+  * Licensed under [MIT License](https://gitlab.com/biom4st3r/optimizedcrafting/-/blob/default/LICENSE)
+  * Currently maintained by [biom4st3r1](https://www.curseforge.com/members/biom4st3r1/projects)
+  * 0% Complete.
+* [Very Many Players](https://modrinth.com/mod/vmp-fabric)
+  * Licensed under [MIT License](https://github.com/RelativityMC/VMP-fabric/blob/ver/1.19.3/LICENSE)
+  * Currently maintained by [RelativityMC](https://github.com/RelativityMC)
+  * 1% Complete.
+* [ServerCore](https://modrinth.com/mod/servercore)
+  * Licensed under MIT License
+  * Currently maintained by [Wesley1808](https://modrinth.com/user/Wesley1808)
+  * 0% Complete.
+* [Concurrent Chunk Management Engine](https://modrinth.com/mod/c2me-fabric)
+  * Licensed under [MIT License](https://github.com/RelativityMC/C2ME-fabric/blob/ver/1.19.3/LICENSE)
+  * Currently maintained by [RelativityMC](https://github.com/RelativityMC)
+  * 0% Complete.
+* [DimensionalThreading](https://github.com/WearBlackAllDay/DimensionalThreading)
+  * Licensed under [MIT License](https://github.com/WearBlackAllDay/DimensionalThreading/blob/master/LICENSE)
+  * Currently maintained by [WearBlackAllDay](https://github.com/WearBlackAllDay)
+  * 0% Complete.
+* [World Specific View Distance](https://modrinth.com/mod/worldspecificviewdistance)
+  * Licensed under [MIT License](https://github.com/BasiqueEvangelist/worldspecificviewdistance-fabric/blob/1.19/LICENSE)
+  * Currently maintained by [BasiqueEvangelist](https://modrinth.com/user/BasiqueEvangelist)
+  * 0% Complete.
+* [Entity View Distance](https://modrinth.com/mod/entity-view-distance)
+  * Licensed under [GNU Lesser General Public License v3.0](https://github.com/Patbox/EntityViewDistance/blob/1.18/LICENSE)
+  * Currently maintained by [Patbox](https://modrinth.com/user/Patbox)
+  * 0% Complete.
+* [FerriteCore](https://modrinth.com/mod/ferrite-core)
+  * Licensed under [MIT License](https://github.com/malte0811/FerriteCore/blob/1.19/LICENSE)
+  * Currently maintained by [malte0811](https://modrinth.com/user/malte0811)
+  * 0% Complete.
+* [Krypton](https://modrinth.com/mod/krypton)
+  * Licensed under [GNU Lesser General Public License v3.0](https://github.com/astei/krypton/blob/master/LICENSE)
+  * Currently maintained by [astei](https://modrinth.com/user/astei)
+  * 0% Complete.
