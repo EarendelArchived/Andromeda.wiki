@@ -143,7 +143,7 @@
   * Currently maintained by [SmushyTaco](https://modrinth.com/user/SmushyTaco)
   * Fully supported in Andromeda
 
-## Todo
+### Todo
 * [Lithium](https://modrinth.com/mod/lithium)
   * Licensed under [GNU Lesser General Public License v3.0](https://github.com/CaffeineMC/lithium-fabric/blob/1.19.x/dev/LICENSE.txt)
   * Currently maintained by [CaffeineMC](https://github.com/CaffeineMC)
