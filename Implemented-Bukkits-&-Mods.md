@@ -1,5 +1,5 @@
-## Ported Bukkits
-### Based on
+# Ported Bukkits
+## Based on
 * [Bukkit](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/bukkit/browse), [CraftBukkit](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/craftbukkit/browse) and [Spigot](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/spigot/browse)
   * Licensed under [GNU General Public License v3.0](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/bukkit/browse/LICENCE.txt)
   * Currently maintained by [SpigotMC](https://hub.spigotmc.org/stash/projects/SPIGOT)
@@ -7,7 +7,7 @@
   * Licensed under [GNU General Public License v3.0](https://github.com/PaperMC/Paper/blob/master/licenses/GPL.md)
   * Currently maintained by [PaperMC](https://github.com/PaperMC)
 
-### Patched
+## Patched
 * [Pufferfish](https://github.com/pufferfish-gg/Pufferfish)
   * Licensed under [GNU General Public License v3.0](https://github.com/pufferfish-gg/Pufferfish/blob/ver/1.19/PATCH-LICENSE)
   * Currently maintained by [Pufferfish Studios LLC](https://github.com/pufferfish-gg)
@@ -109,8 +109,8 @@
   * Currently maintained by [duplexsystem](https://github.com/duplexsystem)
   * 0% Complete.
 
-## Implemented mods
-### Upstream
+# Implemented mods
+## Upstream
 * [Alternate Current](https://modrinth.com/mod/alternate-current)
   * Provides Redstone Optimization
   * Licensed under [MIT License](https://github.com/SpaceWalkerRS/alternate-current/blob/main/LICENSE)
@@ -121,7 +121,7 @@
   * Licensed under [GNU Lesser General Public License v3.0](https://github.com/PaperMC/Starlight/blob/fabric/LICENSE)
   * Currently maintained by [PaperMC](https://github.com/PaperMC/Paper)
 
-### Andromeda
+## Andromeda
 * [Boat Fall](https://modrinth.com/mod/boat-fall)
   * Provides options for fixing [MC-98160](https://bugs.mojang.com/browse/MC-98160) and [MC-105103](https://bugs.mojang.com/browse/MC-105103).
   * Licensed under [BSD 3-Clause License](https://github.com/EcoBuilder13/boat-fall/blob/1.19.x/LICENSE)
@@ -143,7 +143,7 @@
   * Currently maintained by [SmushyTaco](https://modrinth.com/user/SmushyTaco)
   * Fully supported in Andromeda
 
-### Todo
+## Todo
 * [Lithium](https://modrinth.com/mod/lithium)
   * Licensed under [GNU Lesser General Public License v3.0](https://github.com/CaffeineMC/lithium-fabric/blob/1.19.x/dev/LICENSE.txt)
   * Currently maintained by [CaffeineMC](https://github.com/CaffeineMC)
