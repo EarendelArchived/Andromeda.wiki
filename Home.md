@@ -42,12 +42,74 @@ Welcome to the Andromeda wiki!
 * [Kaiiju](https://github.com/kugge/Kaiiju)
   * Licensed under [GNU General Public License v3.0](https://github.com/kugge/Kaiiju/blob/ver/1.19.3/LICENSE)
   * Currently maintained by [kugge](https://github.com/kugge)
-  * Patch porting is 50% complete. [You can check the remaining patches here]
+  * Patch porting is 50% complete. [You can check the remaining patches here](https://github.com/TeamEarendel/Andromeda/tree/ver/1.19.3/patches/todo)
 * [MultiPaper](https://github.com/MultiPaper/MultiPaper)
   * Licensed under [GNU General Public License v3.0](https://github.com/MultiPaper/MultiPaper/blob/main/LICENSE.txt)
   * Currently maintained by [MultiPaper](https://github.com/MultiPaper/MultiPaper)
   * Currently, only one patch is supported.
   * Multi-server feature is not supported.
+
+### Work in progress
+* [Slice](https://github.com/Cryptite/Slice)
+  * Licensed under [MIT License](https://github.com/Cryptite/Slice/blob/master/LICENSE)
+  * Currently maintained by [Cryptite](https://github.com/Cryptite)
+  * 0% Complete.
+* [JettPack](https://gitlab.com/Titaniumtown/JettPack)
+  * Licensed under [GNU General Public License v3.0](https://gitlab.com/Titaniumtown/JettPack/-/blob/main/LICENSE)
+  * Currently maintained by [Titaniumtown](https://gitlab.com/Titaniumtown)
+  * On hiatus, since March 2022
+  * 0% Complete.
+* [Gale](https://github.com/GaleMC/Gale)
+  * Licensed under [GNU General Public License v3.0](https://github.com/GaleMC/Gale/blob/dev/license/GPL-3.0.txt)
+  * Currently maintained by [GaleMC](https://github.com/GaleMC)
+  * 0% Complete.
+* [PaperDragon](https://github.com/domnian/PaperDragon)
+  * Licensed under [GNU General Public License v3.0](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/bukkit/browse/LICENCE.txt) depending on the upstream
+  * Currently maintained by [domnian](https://github.com/domnian)
+  * 0% Complete.
+* [papyrus](https://github.com/TheKinrar/papyrus)
+  * Licensed under [GNU General Public License v3.0](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/bukkit/browse/LICENCE.txt) depending on the upstream
+  * Currently maintained by [TheKinrar](https://github.com/TheKinrar)
+  * 0% Complete.
+* [Pearl](https://github.com/Pearl-Project/Pearl)
+  * Licensed under [MIT License](https://github.com/Pearl-Project/Pearl/blob/main/LICENSE)
+  * Currently maintained by [Pearl Project](https://github.com/Pearl-Project)
+  * 0% Complete.
+* [ktp](https://github.com/lynxplay/ktp)
+  * Licensed under [GNU General Public License v3.0](https://github.com/lynxplay/ktp/blob/main/licenses/GPL.md)
+  * Currently maintained by [lynxplay](https://github.com/lynxplay)
+  * 0% Complete.
+* [Mirai](https://github.com/etil2jz/Mirai)
+  * Licensed under [GNU General Public License v3.0](https://github.com/etil2jz/Mirai/blob/ver/1.19.2/LICENSE.md)
+  * Currently maintained by [etil2jz](https://github.com/etil2jz)
+  * On hiatus, since October 2022
+  * 0% Complete.
+* [Suki](https://github.com/SuCraft/Suki)
+  * Licensed under [GNU General Public License v3.0](https://github.com/SuCraft/Suki/blob/master/LICENSE.md)
+  * Currently maintained by [SuCraft](https://github.com/SuCraft)
+  * 0% Complete.
+* [EmpireCraft](https://github.com/starlis/empirecraft)
+  * Licensed under [GNU General Public License v3.0](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/bukkit/browse/LICENCE.txt) depending on the upstream
+  * Currently maintained by [Starlis](https://github.com/starlis)
+  * 0% Complete.
+
+### Todo
+* [SportPaper](https://github.com/Electroid/SportPaper)
+  * Licensed under [GNU General Public License v3.0](https://github.com/Electroid/SportPaper/blob/main/licenses/GPL.md)
+  * Currently maintained by [Electroid](https://github.com/Electroid)
+  * 0% Complete.
+* [Leaf](https://github.com/Winds-Studio/Leaf)
+  * Licensed under [MIT License](https://github.com/Winds-Studio/Leaf/blob/ver/1.19.3/LICENSE)
+  * Currently maintained by [Winds Studio](https://github.com/Winds-Studio)
+  * 0% Complete.
+* [MikuServer](https://github.com/MikuMC/MikuServer)
+  * Licensed under [MIT License](https://github.com/MikuMC/MikuServer/blob/ver/1.19.3/LICENSE)
+  * Currently maintained by [Cryptite](https://github.com/Cryptite)
+  * 0% Complete.
+* [Hydrinity](https://github.com/duplexsystem/Hydrinity)
+  * Licensed under [MIT License](https://github.com/duplexsystem/Hydrinity/blob/master/LICENSE.md)
+  * Currently maintained by [duplexsystem](https://github.com/duplexsystem)
+  * 0% Complete.
 
 ## Implemented mods
 ### Upstream
