@@ -142,6 +142,16 @@
   * Licensed under GNU Lesser General Public License v3.0
   * Currently maintained by [SmushyTaco](https://modrinth.com/user/SmushyTaco)
   * Fully supported in Andromeda
+* [Persistent Pearls](https://modrinth.com/mod/persistent-pearls)
+  * Provides options to disable ender pearl despawning.
+  * Licensed under [MIT License](https://github.com/enjarai/persistent-pearls/blob/master/LICENSE)
+  * Currently maintained by [enjarai](https://modrinth.com/user/enjarai)
+  * Fully supported in Andromeda
+* [MC-237017 fix](https://github.com/Andrew6rant/MC-237017-Fix)
+  * Provides options to fix [MC-237017](https://bugs.mojang.com/browse/MC-237017)
+  * Licensed under [MIT License](https://github.com/Andrew6rant/MC-237017-Fix/blob/main/LICENSE)
+  * Currently maintained by [Andrew6rant](https://github.com/Andrew6rant)
+  * Fully supported in Andromeda
 
 ### Todo
 * [Lithium](https://modrinth.com/mod/lithium)
