@@ -1,1 +1,1 @@
-Copyright (C) 2022 TeamEarendel, All Rights Reserved.
+Copyright (C) 2022-2023 TeamEarendel, All Rights Reserved.
