@@ -108,6 +108,10 @@
   * Licensed under [MIT License](https://github.com/duplexsystem/Hydrinity/blob/master/LICENSE.md)
   * Currently maintained by [duplexsystem](https://github.com/duplexsystem)
   * 0% Complete.
+* [Hearse](https://github.com/Era4FunMC/Hearse)
+  * Licensed under [MIT License](https://github.com/Era4FunMC/Hearse/blob/ver/1.19.3/LICENSE)
+  * Currently maintained by [Era4FunMC](https://github.com/Era4FunMC)
+  * 0% Complete.
 
 # Implemented mods
 ## Upstream
